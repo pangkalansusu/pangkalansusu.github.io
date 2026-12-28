@@ -135,7 +135,8 @@ footer a:hover{color:var(--gold)}
     <a href="artikel/">300 Artikel</a>
     <a href="#video" onclick="showHome(event)">Video</a>
     <a href="#kategori" onclick="showHome(event)">Kategori</a>
-    <a href="#tentang" onclick="showHome(event)">Tentang</a>
+    <a href="tentang.html">Tentang</a>
+    <a href="kontak.html">Kontak</a>
     <a class="btn" href="artikel/">Baca Artikel</a>
     <button class="btn outline" onclick="document.body.classList.toggle('dark')">🌙 Gelap</button>
   </nav>
@@ -241,6 +242,14 @@ footer a:hover{color:var(--gold)}
       <a href="#video">YouTube PangkalanSusu</a>
     </div>
   </div>
+  <div style="border-top:1px solid rgba(255,255,255,.18);margin-top:22px;padding-top:14px;text-align:center;font-size:13.5px">
+      <a href="tentang.html" style="display:inline;margin:0 8px">Tentang Kami</a>
+      <a href="kontak.html" style="display:inline;margin:0 8px">Kontak</a>
+      <a href="privasi.html" style="display:inline;margin:0 8px">Kebijakan Privasi</a>
+      <a href="kebijakan-cookie.html" style="display:inline;margin:0 8px">Kebijakan Cookie</a>
+      <a href="syarat-ketentuan.html" style="display:inline;margin:0 8px">Syarat &amp; Ketentuan</a>
+      <a href="disclaimer.html" style="display:inline;margin:0 8px">Disclaimer</a>
+    </div>
   <div class="foot-bottom">
     <span>© 2026 PangkalanSusu — Pangkalan Susu, Langkat</span>
     <span>Dibangun dengan GitHub Pages</span>
@@ -295,6 +304,21 @@ function showHome(e){
   document.title="Pangkalan Susu, Langkat, Indonesia — Global Information Portal | PangkalanSusu";
 }
 renderChips(); renderGrid(); renderCatBlocks();
+</script>
+<div id="cookie-banner" style="display:none;position:fixed;left:14px;right:14px;bottom:14px;z-index:99;background:#073d23;color:#eef4ee;border:1px solid #e8a317;border-radius:14px;padding:16px 18px;box-shadow:0 10px 30px rgba(0,0,0,.3);max-width:720px;margin:auto;font-size:14px;line-height:1.55">
+<strong>🍪 Kami menggunakan cookie</strong><br>
+Situs ini menggunakan cookie untuk preferensi tampilan, statistik, dan iklan Google AdSense agar pengalaman Anda lebih baik. Dengan menekan Setuju, Anda menyetujui <a href="privasi.html" style="color:#f2b705;font-weight:700">Kebijakan Privasi</a> dan <a href="kebijakan-cookie.html" style="color:#f2b705;font-weight:700">Kebijakan Cookie</a> kami.
+<div style="margin-top:12px;display:flex;gap:10px;flex-wrap:wrap">
+<button id="cookie-accept" style="background:#e8a317;color:#231a02;border:0;border-radius:999px;padding:9px 20px;font-weight:800;cursor:pointer">Setuju</button>
+<button id="cookie-decline" style="background:transparent;color:#eef4ee;border:1.5px solid #dcefe0;border-radius:999px;padding:9px 20px;font-weight:700;cursor:pointer">Tolak Cookie Non-Esensial</button>
+</div></div>
+<script>
+(function(){try{
+ if(!localStorage.getItem('pangkalansusu-cookie-consent')){
+  var b=document.getElementById('cookie-banner'); b.style.display='block';
+  document.getElementById('cookie-accept').onclick=function(){localStorage.setItem('pangkalansusu-cookie-consent','accepted');b.style.display='none';};
+  document.getElementById('cookie-decline').onclick=function(){localStorage.setItem('pangkalansusu-cookie-consent','declined');b.style.display='none';};
+ }}catch(e){}})();
 </script>
 </body>
 </html>
