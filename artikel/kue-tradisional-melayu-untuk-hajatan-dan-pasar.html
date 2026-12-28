@@ -44,7 +44,7 @@ footer{background:#073d23;color:#dcefe0;text-align:center;padding:22px 16px;font
 <div class="tts-status" id="tts-status">Tekan Dengarkan untuk mendengar artikel ini dibacakan dengan suara bahasa Indonesia.</div>
 </div>
 
-<figure><svg viewBox="0 0 440 330" role="img" aria-label="Ilustrasi Kue Tradisional Melayu untuk Hajatan dan Pasar" style="width:100%;height:auto;display:block;border-radius:12px;background:#f4f7f0"><rect width="440" height="330" fill="#f4f7f0"/><circle cx="382" cy="52" r="34" fill="#dcefe0"/><circle cx="52" cy="288" r="42" fill="#dcefe0"/><path d="M110 150 L150 95 H290 L330 150 Z" fill="#e8a317"/><rect x="130" y="150" width="180" height="115" fill="#fff" stroke="#0b4f2e" stroke-width="5"/><rect x="195" y="200" width="50" height="65" fill="#0b4f2e"/></svg><figcaption>Ilustrasi: kue tradisional melayu untuk hajatan dan pasar di Pangkalan Susu, Langkat.</figcaption></figure>
+<figure><img src="img/kue-tradisional-melayu-untuk-hajatan-dan-pasar.jpg" alt="Kue Tradisional Melayu untuk Hajatan dan Pasar" width="800" height="450" loading="lazy" style="width:100%;height:auto;display:block;border-radius:12px"><figcaption>Foto ilustrasi: Kue Tradisional Melayu untuk Hajatan dan Pasar — sumber foto Pexels.</figcaption></figure>
 <p><strong>Kue Tradisional Melayu untuk Hajatan dan Pasar</strong> adalah topik yang dekat dengan kehidupan masyarakat Pangkalan Susu, Kabupaten Langkat, Sumatera Utara. Artikel ini membahas kue-kue kampung dalam acara dan jualan harian, dengan uraian yang disusun runtut agar mudah dipahami warga, pelajar, perantau, maupun pembaca dari luar daerah yang ingin mengenal kawasan pesisir ini lebih dalam dan lebih utuh.</p>
 <p>Pangkalan Susu merupakan kecamatan pesisir dengan luas wilayah 151,10 kilometer persegi, penduduk 46.174 jiwa menurut data tahun 2024, dan kepadatan sekitar 306 jiwa per kilometer persegi. Wilayahnya terdiri atas sembilan desa dan dua kelurahan, memakai kode pos 20858, kode Kemendagri 12.05.15, dan kode BPS 1213200. Dalam konteks itulah pembahasan mengenai kue-kue kampung dalam acara dan jualan harian menjadi penting, karena menyentuh langsung keseharian warga: cara mereka bekerja, berbelanja, mengurus dokumen, menjaga lingkungan, dan merawat kebersamaan di kampung halaman.</p>
 <h2>Gambaran Umum</h2>
@@ -67,8 +67,15 @@ footer{background:#073d23;color:#dcefe0;text-align:center;padding:22px 16px;font
 <p>Kue Tradisional Melayu untuk Hajatan dan Pasar pada akhirnya adalah cerminan kehidupan Pangkalan Susu itu sendiri: sederhana, pekerja keras, dan penuh kebersamaan. Dengan memahami kue-kue kampung dalam acara dan jualan harian secara lebih baik, warga dapat menjaga warisan kampung halaman sekaligus menyiapkan masa depan yang lebih sejahtera bagi anak cucu. Semoga uraian ini bermanfaat dan menambah kecintaan pembaca pada tanah kelahiran di pesisir Langkat, Sumatera Utara.</p>
 <div class="blogbox"><strong>Baca juga di Blog PKL SUSU</strong><br>Artikel terkait topik ini dapat dibaca di blog resmi PKL SUSU: <a href="https://pkl-susu.blogspot.com/search/label/UMKM" target="_blank" rel="noopener">UMKM di pkl-susu.blogspot.com →</a></div>
 <div class="refs"><strong>Referensi</strong><ul><li><a href="https://pkl-susu.blogspot.com/" target="_blank" rel="noopener">Blog PKL SUSU — Portal Informasi Pangkalan Susu</a></li></ul></div>
+<div class="comments" style="background:#fff;border:1px solid #e2e8de;border-radius:12px;padding:18px;margin:28px 0">
+<h2 style="margin-top:0">💬 Komentar Facebook</h2>
+<p style="font-size:14px;color:#5a665e">Sampaikan pendapat, pertanyaan, atau tambahan informasi tentang artikel ini melalui akun Facebook Anda. Komentar yang sopan dan bermanfaat sangat kami hargai.</p>
+<div id="fb-root"></div>
+<script async defer crossorigin="anonymous" src="https://connect.facebook.net/id_ID/sdk.js#xfbml=1&version=v21.0"></script>
+<div class="fb-comments" data-href="https://pangkalansusu.github.io/artikel/kue-tradisional-melayu-untuk-hajatan-dan-pasar.html" data-width="100%" data-numposts="10" data-order-by="social"></div>
+</div>
 </article></main>
-<footer>© 2026 PangkalanSusu — Pangkalan Susu, Langkat · <a href="../">Kembali ke Beranda</a></footer>
+<footer><nav style="display:flex;flex-wrap:wrap;gap:8px 18px;justify-content:center;margin-bottom:10px"><a href="../tentang.html">Tentang Kami</a><a href="../kontak.html">Kontak</a><a href="../privasi.html">Kebijakan Privasi</a><a href="../kebijakan-cookie.html">Kebijakan Cookie</a><a href="../syarat-ketentuan.html">Syarat &amp; Ketentuan</a><a href="../disclaimer.html">Disclaimer</a></nav><div>© 2026 PangkalanSusu — Global Information Portal • Pangkalan Susu, Langkat, Indonesia</div></footer>
 <script>
 (function(){
 var play=document.getElementById('tts-play'),pause=document.getElementById('tts-pause'),stop=document.getElementById('tts-stop'),rate=document.getElementById('tts-rate'),status=document.getElementById('tts-status');
@@ -120,6 +127,26 @@ stop.addEventListener('click',function(){ speechSynthesis.cancel(); finish('Baca
 rate.addEventListener('change',function(){ if(playing&&!paused){ speechSynthesis.cancel(); speakNext(); } });
 if(speechSynthesis.onvoiceschanged!==undefined) speechSynthesis.onvoiceschanged=function(){};
 window.addEventListener('beforeunload',function(){ speechSynthesis.cancel(); });
+})();
+</script>
+<div id="cookie-banner" style="display:none;position:fixed;left:16px;right:16px;bottom:16px;z-index:9999;max-width:760px;margin:auto;background:#073d23;color:#fff;border-radius:14px;padding:16px 18px;box-shadow:0 10px 30px rgba(0,0,0,.25);font-size:14px;line-height:1.55">
+<p style="margin:0 0 12px">Website PangkalanSusu menggunakan cookie untuk meningkatkan pengalaman membaca dan menganalisis kunjungan. Baca <a href="../privasi.html" style="color:#f2b705;font-weight:700">Kebijakan Privasi</a> dan <a href="../kebijakan-cookie.html" style="color:#f2b705;font-weight:700">Kebijakan Cookie</a> kami.</p>
+<div style="display:flex;flex-wrap:wrap;gap:10px">
+<button type="button" id="cookie-accept" style="background:#e8a317;color:#231a02;border:0;border-radius:999px;padding:9px 18px;font-weight:800;cursor:pointer">Setuju</button>
+<button type="button" id="cookie-reject" style="background:transparent;color:#fff;border:1.5px solid rgba(255,255,255,.6);border-radius:999px;padding:9px 18px;font-weight:700;cursor:pointer">Tolak Cookie Non-Esensial</button>
+</div></div>
+<script>
+(function(){
+var banner=document.getElementById('cookie-banner');
+try{
+ if(!localStorage.getItem('pangkalansusu-cookie-consent')) banner.style.display='block';
+}catch(e){ banner.style.display='block'; }
+function choose(value){
+ try{ localStorage.setItem('pangkalansusu-cookie-consent',value); }catch(e){}
+ banner.style.display='none';
+}
+document.getElementById('cookie-accept').addEventListener('click',function(){choose('accepted');});
+document.getElementById('cookie-reject').addEventListener('click',function(){choose('rejected');});
 })();
 </script>
 </body></html>
