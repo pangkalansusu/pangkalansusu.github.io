@@ -327,8 +327,9 @@ window.pklsusuFeed=function(data){
   const entries=(data.feed&&data.feed.entry)||[];
   posts=entries.map((en,i)=>{
     const link=(en.link||[]).find(l=>l.rel==="alternate");
-    const thumb=en["media$thumbnail"]?en["media$thumbnail"].url.replace(/\/s72-c\//,"/w640-h360-p-k-no-nu/"):"";
     const content=(en.content&&en.content.$t)||(en.summary&&en.summary.$t)||"";
+    let thumb=en["media$thumbnail"]?en["media$thumbnail"].url.replace(/\/s72-c\//,"/w640-h360-p-k-no-nu/"):"";
+    if(!thumb){ const m=content.match(/<img[^>]+src=["']([^"']+)["']/i); if(m) thumb=m[1]; }
     return {i,title:(en.title&&en.title.$t)||"Tanpa judul",url:link?link.href:BLOG,
       published:(en.published&&en.published.$t)||"",
       author:(en.author&&en.author[0]&&en.author[0].name&&en.author[0].name.$t)||"PKLSUSU",
