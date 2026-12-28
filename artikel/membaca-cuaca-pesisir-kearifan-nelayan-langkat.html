@@ -43,7 +43,7 @@ footer{background:#073d23;color:#dcefe0;text-align:center;padding:22px 16px;font
 <div class="tts-status" id="tts-status">Tekan Dengarkan untuk mendengar artikel ini dibacakan dengan suara bahasa Indonesia.</div>
 </div>
 
-<figure><img src="img/membaca-cuaca-pesisir-kearifan-nelayan-langkat.jpg" alt="Membaca Cuaca Pesisir, Kearifan Nelayan Langkat" width="800" height="450" loading="lazy" style="width:100%;height:auto;display:block;border-radius:12px"><figcaption>Foto ilustrasi: Membaca Cuaca Pesisir, Kearifan Nelayan Langkat — sumber foto Pexels.</figcaption></figure>
+<figure><img src="https://images.pexels.com/photos/13662552/pexels-photo-13662552.jpeg?auto=compress&cs=tinysrgb&w=800&h=450&fit=crop" alt="Membaca Cuaca Pesisir, Kearifan Nelayan Langkat" width="800" height="450" loading="lazy" style="width:100%;height:auto;display:block;border-radius:12px"><figcaption>Foto ilustrasi: Membaca Cuaca Pesisir, Kearifan Nelayan Langkat — sumber foto Pexels.</figcaption></figure>
 <p><strong>Membaca Cuaca Pesisir, Kearifan Nelayan Langkat</strong> adalah topik yang dekat dengan kehidupan masyarakat Pangkalan Susu, Kabupaten Langkat, Sumatera Utara. Artikel ini membahas pengetahuan turun-temurun membaca angin, awan, dan gelombang, dengan uraian yang disusun secara runtut agar mudah dipahami warga, pelajar, perantau, maupun pembaca dari luar daerah yang ingin mengenal kawasan pesisir ini lebih dalam.</p>
 <p>Sebagian warga Pangkalan Susu menggantungkan penghidupan pada laut. Nelayan skala kecil berangkat mengikuti pasang, menangkap ikan, udang, kepiting, dan kerang, lalu menjual atau mengolah hasilnya untuk kebutuhan keluarga. Dalam konteks itulah pembahasan mengenai pengetahuan turun-temurun membaca angin, awan, dan gelombang menjadi penting, karena menyentuh langsung keseharian warga: cara mereka bekerja, berbelanja, mengurus dokumen, menjaga lingkungan, dan merawat kebersamaan di kampung halaman.</p>
 <h2>Gambaran Umum</h2>
@@ -147,5 +147,12 @@ function choose(value){
 document.getElementById('cookie-accept').addEventListener('click',function(){choose('accepted');});
 document.getElementById('cookie-reject').addEventListener('click',function(){choose('rejected');});
 })();
+</script>
+<button id="btn-top" aria-label="Kembali ke atas" title="Kembali ke atas" style="display:none;position:fixed;right:16px;bottom:16px;z-index:98;background:#0b4f2e;color:#fff;border:2px solid #e8a317;border-radius:999px;padding:11px 16px;font-weight:800;font-size:13.5px;cursor:pointer;box-shadow:0 8px 22px rgba(0,0,0,.28)">↑ TOP</button>
+<script>
+(function(){var b=document.getElementById('btn-top');if(!b)return;
+function t(){b.style.display=(window.scrollY>400)?'block':'none';}
+window.addEventListener('scroll',t,{passive:true});t();
+b.addEventListener('click',function(){window.scrollTo({top:0,behavior:'smooth'});});})();
 </script>
 </body></html>
