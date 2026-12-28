@@ -93,6 +93,17 @@ body.dark .chip{color:#bfe6c4}
 .view-all{display:inline-block;margin-top:16px;font-weight:800}
 .status{text-align:center;padding:40px 16px;color:var(--muted)}
 .video-frame{aspect-ratio:16/9;width:100%;max-width:560px;display:block;margin:0 auto;border:0;border-radius:12px;background:#000}
+.video-facade{position:relative;aspect-ratio:16/9;width:100%;max-width:560px;margin:0 auto;border-radius:16px;overflow:hidden;cursor:pointer;background:linear-gradient(135deg,#073d23,#0b4f2e 45%,#14532d 70%,#7f1d1d);box-shadow:0 14px 34px rgba(7,61,35,.30);border:2px solid #e8a317}
+.video-facade .vf-wave{position:absolute;inset:auto -10% -38% -10%;height:70%;background:radial-gradient(ellipse at 30% 0,rgba(232,163,23,.55),transparent 55%),radial-gradient(ellipse at 75% 10%,rgba(76,154,63,.65),transparent 60%)}
+.video-facade .vf-badge{position:absolute;top:12px;left:12px;background:#e8a317;color:#073d23;font-size:11px;font-weight:800;letter-spacing:.06em;padding:5px 10px;border-radius:999px}
+.video-facade .vf-live{position:absolute;top:12px;right:12px;background:#dc2626;color:#fff;font-size:11px;font-weight:800;letter-spacing:.06em;padding:5px 10px;border-radius:999px}
+.video-facade .vf-play{position:absolute;top:50%;left:50%;transform:translate(-50%,-58%);width:74px;height:74px;border-radius:50%;background:#dc2626;border:3px solid #fff;display:flex;align-items:center;justify-content:center;box-shadow:0 10px 26px rgba(0,0,0,.4);transition:transform .18s ease}
+.video-facade:hover .vf-play,.video-facade:focus-visible .vf-play{transform:translate(-50%,-58%) scale(1.09)}
+.video-facade .vf-play::after{content:"";border-left:24px solid #fff;border-top:15px solid transparent;border-bottom:15px solid transparent;margin-left:7px}
+.video-facade .vf-title{position:absolute;left:0;right:0;bottom:0;padding:34px 18px 14px;color:#fff;text-align:center;background:linear-gradient(transparent,rgba(0,0,0,.55))}
+.video-facade .vf-title b{display:block;font-size:clamp(16px,3.4vw,21px);line-height:1.25}
+.video-facade .vf-title small{opacity:.92;font-size:12.5px}
+@media(max-width:640px){.video-facade{border-radius:13px}.video-facade .vf-play{width:60px;height:60px}.video-facade .vf-play::after{border-left-width:19px;border-top-width:12px;border-bottom-width:12px}}
 .video-btns{display:flex;gap:10px;flex-wrap:wrap;margin-top:14px;justify-content:center}
 .cta{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:22px;text-align:center;margin-bottom:36px}
 .cta h2{margin-bottom:10px}
@@ -208,7 +219,19 @@ footer a:hover{color:var(--gold)}
     <span class="eyebrow">Channel YouTube PKLSUSU</span>
     <h2 style="margin:8px 0">Ayo Menonton Video Pangkalan Susu di Channel PKLSUSU</h2>
     <p class="sub" style="margin-bottom:20px;max-width:720px">Ayo mampir dan menonton video Pangkalan Susu dengan segala kreasi dan lagu-lagunya tentang daerah Pangkalan Susu di channel YouTube <b>PKLSUSU</b> — DJ remix dangdut disco Melayu Langkat, slow rock rindu kampung halaman, lagu daerah, vlog suasana kampung, dan kreasi lainnya karya Bang Sulaiman. Tonton video terbarunya di bawah ini, lalu subscribe supaya tidak ketinggalan unggahan berikutnya.</p>
-    <iframe class="video-frame" src="https://www.youtube-nocookie.com/embed/videoseries?list=UUxriZr40y5eoY8G6YzlTROA" title="Video Terbaru dari Channel YouTube PKLSUSU" loading="lazy" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
+    <div class="video-facade" id="video-facade" role="button" tabindex="0" aria-label="Putar video terbaru channel YouTube PKLSUSU">
+      <div class="vf-wave"></div>
+      <span class="vf-badge">▶ CHANNEL PKLSUSU</span>
+      <span class="vf-live">VIDEO TERBARU</span>
+      <span class="vf-play"></span>
+      <div class="vf-title"><b>Lagu &amp; Kreasi Pangkalan Susu</b><small>DJ Remix Melayu Langkat • Slow Rock Rindu Kampung • Vlog Kampung Halaman — klik untuk menonton</small></div>
+    </div>
+    <script>
+    (function(){var f=document.getElementById('video-facade');if(!f)return;
+    function play(){var i=document.createElement('iframe');i.className='video-frame';i.src='https://www.youtube-nocookie.com/embed/videoseries?list=UUxriZr40y5eoY8G6YzlTROA&autoplay=1';i.title='Video Terbaru dari Channel YouTube PKLSUSU';i.allow='accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture';i.allowFullscreen=true;f.replaceWith(i);}
+    f.addEventListener('click',play);
+    f.addEventListener('keydown',function(e){if(e.key==='Enter'||e.key===' '){e.preventDefault();play();}});})();
+    </script>
     <div class="video-btns">
       <a class="btn red" href="https://www.youtube.com/@pklsusu?sub_confirmation=1" target="_blank" rel="noopener">▶ Subscribe Channel PKLSUSU</a>
       <a class="btn outline" href="https://www.youtube.com/@pklsusu/videos" target="_blank" rel="noopener">Tonton Semua Video PKLSUSU</a>
