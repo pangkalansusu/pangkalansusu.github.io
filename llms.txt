@@ -1,0 +1,18 @@
+# PangkalanSusu
+
+> Portal informasi Kecamatan Pangkalan Susu, Kabupaten Langkat, Sumatera Utara, Indonesia. Artikel original tentang desa dan kelurahan, adat budaya Melayu Langkat, suku dan agama, pendidikan, kesehatan, nelayan dan hasil laut, pertanian dan tambak, pasar dan UMKM, pemerintahan, polisi dan TNI, pulau, wisata, masjid dan gereja, serta kehidupan warga pesisir.
+
+## Halaman utama
+- [Beranda](https://pangkalansusu.github.io/): pencarian dan artikel pilihan
+- [Daftar Artikel](https://pangkalansusu.github.io/artikel/): semua artikel per kategori
+- [Tentang Kami](https://pangkalansusu.github.io/tentang.html)
+- [Kontak](https://pangkalansusu.github.io/kontak.html)
+- [RSS](https://pangkalansusu.github.io/rss.xml)
+
+## Jaringan
+- [Blog PKL SUSU](https://pkl-susu.blogspot.com/)
+- [Bang Sulaiman](https://bangsulaiman.github.io/)
+- [Sulaiman Dua](https://sulaimandua.github.io/)
+- [YouTube PKLSUSU](https://www.youtube.com/@pklsusu)
+
+Data lokal mengacu sumber resmi seperti BPS Kecamatan Pangkalan Susu Dalam Angka, Dapodik Kemendikdasmen, dan Kemendagri, dengan sumber dan tahun disebut di artikel terkait.
