@@ -128,7 +128,7 @@ footer a:hover{color:var(--gold)}
 @media(max-width:900px){.hero-grid,.layout{grid-template-columns:1fr}.grid3{grid-template-columns:1fr 1fr}.foot-grid{grid-template-columns:1fr 1fr}}
 @media(max-width:640px){.grid2,.grid3{grid-template-columns:1fr}nav.menu{margin-left:0;gap:10px}.hero{padding:24px 0}.topbar .wrap{justify-content:center;text-align:center}.sec-head{align-items:flex-start;flex-direction:column}.search{max-width:100%}.foot-grid{grid-template-columns:1fr}h2{font-size:20px}.card img{aspect-ratio:16/8}}
 @media(max-width:400px){.logo small{display:none}nav.menu a{font-size:12.5px}.btn{padding:6px 12px}}
-.side-sticky{position:sticky;top:84px;display:flex;flex-direction:column;gap:14px}
+.side-sticky{position:sticky;top:84px;display:flex;flex-direction:column;gap:14px;max-height:calc(100vh - 100px);overflow-y:auto;scrollbar-width:thin;padding-right:2px}
 .pop-list{list-style:none;margin:0;padding:0;counter-reset:pop}
 .pop-list li{counter-increment:pop;display:flex;gap:10px;padding:9px 0;border-bottom:1px solid var(--line);align-items:flex-start}
 .pop-list li:last-child{border-bottom:0}
@@ -136,7 +136,7 @@ footer a:hover{color:var(--gold)}
 .pop-list a{color:var(--ink);text-decoration:none;font-weight:600;font-size:14.5px;line-height:1.35}
 .pop-list a:hover{color:var(--green)}
 .pop-list small{display:block;color:var(--muted);font-weight:400;font-size:12px;margin-top:2px}
-@media(max-width:900px){.side-sticky{position:static}}
+@media(max-width:900px){.side-sticky{position:static;max-height:none;overflow:visible}}
 </style>
 <script type="application/ld+json">
 {"@context": "https://schema.org", "@graph": [{"@type": "WebSite", "@id": "https://pangkalansusu.github.io/#website", "url": "https://pangkalansusu.github.io/", "name": "PangkalanSusu", "alternateName": "Pangkalan Susu, Langkat", "description": "Global Information Portal • Pangkalan Susu, Langkat, Indonesia", "inLanguage": "id-ID", "publisher": {"@id": "https://pangkalansusu.github.io/#organization"}}, {"@type": "Organization", "@id": "https://pangkalansusu.github.io/#organization", "name": "PangkalanSusu", "url": "https://pangkalansusu.github.io/", "logo": {"@type": "ImageObject", "url": "https://pangkalansusu.github.io/logo.svg"}, "founder": {"@type": "Person", "name": "Bang Sulaiman"}, "areaServed": {"@type": "AdministrativeArea", "name": "Kecamatan Pangkalan Susu, Kabupaten Langkat, Sumatera Utara"}, "sameAs": ["https://pkl-susu.blogspot.com/"]}]}
