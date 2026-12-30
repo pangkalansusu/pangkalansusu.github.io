@@ -128,6 +128,15 @@ footer a:hover{color:var(--gold)}
 @media(max-width:900px){.hero-grid,.layout{grid-template-columns:1fr}.grid3{grid-template-columns:1fr 1fr}.foot-grid{grid-template-columns:1fr 1fr}}
 @media(max-width:640px){.grid2,.grid3{grid-template-columns:1fr}nav.menu{margin-left:0;gap:10px}.hero{padding:24px 0}.topbar .wrap{justify-content:center;text-align:center}.sec-head{align-items:flex-start;flex-direction:column}.search{max-width:100%}.foot-grid{grid-template-columns:1fr}h2{font-size:20px}.card img{aspect-ratio:16/8}}
 @media(max-width:400px){.logo small{display:none}nav.menu a{font-size:12.5px}.btn{padding:6px 12px}}
+.side-sticky{position:sticky;top:84px;display:flex;flex-direction:column;gap:14px}
+.pop-list{list-style:none;margin:0;padding:0;counter-reset:pop}
+.pop-list li{counter-increment:pop;display:flex;gap:10px;padding:9px 0;border-bottom:1px solid var(--line);align-items:flex-start}
+.pop-list li:last-child{border-bottom:0}
+.pop-list li::before{content:counter(pop);flex:0 0 26px;height:26px;border-radius:50%;background:linear-gradient(135deg,var(--green),#12805c);color:#fff;font-weight:800;font-size:13px;display:flex;align-items:center;justify-content:center;margin-top:1px}
+.pop-list a{color:var(--ink);text-decoration:none;font-weight:600;font-size:14.5px;line-height:1.35}
+.pop-list a:hover{color:var(--green)}
+.pop-list small{display:block;color:var(--muted);font-weight:400;font-size:12px;margin-top:2px}
+@media(max-width:900px){.side-sticky{position:static}}
 </style>
 <script type="application/ld+json">
 {"@context": "https://schema.org", "@graph": [{"@type": "WebSite", "@id": "https://pangkalansusu.github.io/#website", "url": "https://pangkalansusu.github.io/", "name": "PangkalanSusu", "alternateName": "Pangkalan Susu, Langkat", "description": "Global Information Portal • Pangkalan Susu, Langkat, Indonesia", "inLanguage": "id-ID", "publisher": {"@id": "https://pangkalansusu.github.io/#organization"}}, {"@type": "Organization", "@id": "https://pangkalansusu.github.io/#organization", "name": "PangkalanSusu", "url": "https://pangkalansusu.github.io/", "logo": {"@type": "ImageObject", "url": "https://pangkalansusu.github.io/logo.svg"}, "founder": {"@type": "Person", "name": "Bang Sulaiman"}, "areaServed": {"@type": "AdministrativeArea", "name": "Kecamatan Pangkalan Susu, Kabupaten Langkat, Sumatera Utara"}, "sameAs": ["https://pkl-susu.blogspot.com/"]}]}
@@ -186,7 +195,19 @@ footer a:hover{color:var(--gold)}
         <div class="status" id="status">Memuat artikel original…</div>
         <div class="center"><button class="btn" id="more" style="display:none" onclick="showMore()">Muat Artikel Lainnya</button></div>
       </div>
-      <aside>
+      <aside class="side-sticky">
+        <div class="side-card">
+          <h3>🔥 Artikel Populer</h3>
+          <ol class="pop-list">
+            <li><a href="artikel/kelurahan-beras-basah-11-lingkungan-kantor-lurah-dan-layanan-warga.html">Kelurahan Beras Basah: 11 Lingkungan, Kantor Lurah &amp; Layanan Warga<small>Profil Desa &amp; Kelurahan</small></a></li>
+            <li><a href="artikel/pltu-pangkalan-susu-kapasitas-800-mw-dermaga-batubara.html">PLTU Pangkalan Susu: Kapasitas, Batubara, Dermaga &amp; Perannya<small>Energi, Dermaga &amp; Transportasi</small></a></li>
+            <li><a href="artikel/masjid-di-pangkalan-susu-nama-dan-data-resmi.html">Masjid di Pangkalan Susu: Nama-Nama yang Terdata<small>Keberagaman Suku &amp; Agama</small></a></li>
+            <li><a href="artikel/pulau-pulau-di-perairan-pangkalan-susu-teluk-aru-lima-pulau-langkat.html">Pulau-Pulau di Perairan Pangkalan Susu &amp; Teluk Aru<small>Pesisir, Sungai &amp; Pulau</small></a></li>
+            <li><a href="artikel/sma-pangkalan-susu-jumlah-nama-jurusan.html">SMA &amp; SMK di Pangkalan Susu: Daftar Nama dan Jurusan<small>Pendidikan &amp; Kesehatan</small></a></li>
+            <li><a href="artikel/industri-di-pangkalan-susu-data-bps-144-unit-usaha.html">Industri di Pangkalan Susu: 144 Unit Usaha Data BPS<small>Energi, Dermaga &amp; Transportasi</small></a></li>
+            <li><a href="artikel/peternakan-pangkalan-susu-dalam-angka-populasi-ternak-bps.html">Peternakan Pangkalan Susu dalam Angka Data BPS<small>Pertanian &amp; Perkebunan</small></a></li>
+          </ol>
+        </div>
         <div class="side-card" id="kategori">
           <h3>Kategori Pilihan</h3>
           <div class="chips" id="chips"></div>
@@ -197,6 +218,8 @@ footer a:hover{color:var(--gold)}
             <a href="artikel/">352 Artikel Original →</a>
             <a href="https://pkl-susu.blogspot.com/" target="_blank" rel="noopener">Blog PKL SUSU →</a>
             <a href="https://www.youtube.com/@pklsusu" target="_blank" rel="noopener">YouTube PKLSUSU →</a>
+            <a href="https://bangsulaiman.github.io/" target="_blank" rel="noopener">Bang Sulaiman →</a>
+            <a href="https://sulaimandua.github.io/" target="_blank" rel="noopener">Sulaiman Dua →</a>
             
           </div>
         </div>
