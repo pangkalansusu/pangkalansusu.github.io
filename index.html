@@ -65,7 +65,7 @@ section.block{margin-bottom:36px}
 .sec-head{display:flex;align-items:flex-end;justify-content:space-between;gap:16px;flex-wrap:wrap;margin-bottom:20px}
 h2{font-size:23px;font-weight:800;line-height:1.2}
 .sub{color:var(--muted);margin-top:4px}
-.layout{display:grid;grid-template-columns:2fr 1fr;gap:16px;align-items:start}
+.layout{display:flex;gap:16px;align-items:flex-start}.layout>div:first-child{flex:2;min-width:0}.layout>aside{flex:1;min-width:0}
 .grid2{display:grid;grid-template-columns:1fr 1fr;gap:14px}
 .grid3{display:grid;grid-template-columns:repeat(3,1fr);gap:14px}
 .card{background:var(--card);border:1px solid var(--line);border-radius:12px;overflow:hidden;box-shadow:0 1px 6px rgba(0,0,0,.05);display:flex;flex-direction:column;cursor:pointer;transition:transform .15s,box-shadow .15s}
@@ -125,7 +125,7 @@ footer a:hover{color:var(--gold)}
 .reader .content h2,.reader .content h3{margin:26px 0 10px}
 .reader .content ul,.reader .content ol{margin:0 0 16px 24px}
 .source{margin-top:32px;background:var(--card);border:1px solid var(--line);border-radius:14px;padding:18px 20px;color:var(--muted);font-size:14.5px}
-@media(max-width:900px){.hero-grid,.layout{grid-template-columns:1fr}.grid3{grid-template-columns:1fr 1fr}.foot-grid{grid-template-columns:1fr 1fr}}
+@media(max-width:900px){.hero-grid{grid-template-columns:1fr}.layout{flex-direction:column}.layout>div:first-child,.layout>aside{width:100%}.grid3{grid-template-columns:1fr 1fr}.foot-grid{grid-template-columns:1fr 1fr}}
 @media(max-width:640px){.grid2,.grid3{grid-template-columns:1fr}nav.menu{margin-left:0;gap:10px}.hero{padding:24px 0}.topbar .wrap{justify-content:center;text-align:center}.sec-head{align-items:flex-start;flex-direction:column}.search{max-width:100%}.foot-grid{grid-template-columns:1fr}h2{font-size:20px}.card img{aspect-ratio:16/8}}
 @media(max-width:400px){.logo small{display:none}nav.menu a{font-size:12.5px}.btn{padding:6px 12px}}
 .side-sticky{position:sticky;top:84px;display:flex;flex-direction:column;gap:14px;max-height:calc(100vh - 100px);overflow-y:auto;scrollbar-width:thin;padding-right:2px}
