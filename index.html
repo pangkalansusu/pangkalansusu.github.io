@@ -24,123 +24,7 @@
 <meta property="og:type" content="website">
 <link rel="icon" type="image/svg+xml" href="/favicon.svg">
 <link rel="apple-touch-icon" href="/logo.svg">
-<style>
-:root{--green:#0b4f2e;--green-dark:#073d23;--green-bright:#4c9a3f;--gold:#e8a317;--bg:#f4f7f0;--card:#fff;--ink:#17211a;--muted:#5a665e;--line:#e2e8de;--chip:#dcefe0}
-body.dark{--bg:#101812;--card:#1a241c;--ink:#eef4ee;--muted:#a9b8ac;--line:#2c3a2f;--chip:#22402c}
-*{box-sizing:border-box;margin:0;padding:0}
-body{font-family:Inter,system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;background:var(--bg);color:var(--ink);line-height:1.55}
-a{color:var(--green);text-decoration:none}
-body.dark a{color:#8fd694}
-.wrap{max-width:1020px;margin:auto;padding:0 16px}
-.topbar{background:var(--green);color:#fff;font-size:12px;padding:5px 0}
-.topbar .wrap{display:flex;justify-content:space-between;gap:14px;flex-wrap:wrap}
-.topbar a{color:#fff;font-weight:700}
-header{position:sticky;top:0;z-index:30;background:var(--card);border-bottom:1px solid var(--line);box-shadow:0 2px 10px rgba(0,0,0,.05)}
-.header-in{display:flex;align-items:center;gap:10px;padding:8px 16px;max-width:1020px;margin:auto;flex-wrap:wrap}
-.logo{display:flex;align-items:center;gap:12px;color:var(--ink)}
-.avatar{width:38px;height:38px;border-radius:50%;background:linear-gradient(135deg,var(--green),var(--green-bright));color:#fff;display:grid;place-items:center;font-weight:800;font-size:18px;border:2px solid var(--gold)}
-.logo b{font-size:17px;display:block;line-height:1.15}
-.logo small{color:var(--muted);font-size:11px}
-nav.menu{margin-left:auto;display:flex;gap:14px;flex-wrap:wrap;align-items:center}
-nav.menu a{color:var(--ink);font-weight:700;font-size:13.5px}
-nav.menu a:hover{color:var(--green-bright)}
-.btn{display:inline-block;border:0;cursor:pointer;font-weight:800;font-size:13px;padding:7px 16px;border-radius:999px;background:var(--green);color:#fff!important}
-.btn:hover{background:var(--green-bright)}
-.btn.gold{background:var(--gold);color:#231a02!important}
-.btn.white{background:#fff;color:var(--green)!important}
-.btn.outline{background:transparent;color:var(--ink)!important;border:1.5px solid var(--line)}
-.btn.red{background:#d92323}
-.hero{background:linear-gradient(120deg,var(--green-dark),var(--green) 55%,var(--green-bright));color:#fff;padding:34px 0}
-.hero-grid{display:grid;grid-template-columns:1.7fr 1fr;gap:22px;align-items:center}
-.eyebrow{color:var(--gold);font-size:12px;font-weight:800;letter-spacing:2px;text-transform:uppercase}
-.hero h1{font-size:clamp(24px,3.6vw,36px);font-weight:800;line-height:1.1;margin:8px 0 10px}
-.hero p{color:#e6f2e4;font-size:14.5px;max-width:600px}
-.search{margin-top:16px;display:flex;background:#fff;border-radius:999px;padding:4px;max-width:560px}
-.search input{flex:1;border:0;outline:none;padding:8px 14px;font-size:14px;border-radius:999px;min-width:0;color:#17211a}
-.glass{background:rgba(255,255,255,.13);border:1px solid rgba(255,255,255,.35);border-radius:14px;padding:16px;backdrop-filter:blur(6px)}
-.glass h3{font-size:16px;margin-bottom:6px}
-.glass p{font-size:13px;margin-bottom:12px}
-main{padding:30px 0 6px}
-section.block{margin-bottom:36px}
-.sec-head{display:flex;align-items:flex-end;justify-content:space-between;gap:16px;flex-wrap:wrap;margin-bottom:20px}
-h2{font-size:23px;font-weight:800;line-height:1.2}
-.sub{color:var(--muted);margin-top:4px}
-.layout{display:flex;gap:16px;align-items:flex-start}.layout>div:first-child{flex:2;min-width:0}.layout>aside{flex:1;min-width:0}
-.grid2{display:grid;grid-template-columns:1fr 1fr;gap:14px}
-.grid3{display:grid;grid-template-columns:repeat(3,1fr);gap:14px}
-.card{background:var(--card);border:1px solid var(--line);border-radius:12px;overflow:hidden;box-shadow:0 1px 6px rgba(0,0,0,.05);display:flex;flex-direction:column;cursor:pointer;transition:transform .15s,box-shadow .15s}
-.card:hover{transform:translateY(-3px);box-shadow:0 10px 24px rgba(11,79,46,.14)}
-.card img{width:100%;aspect-ratio:16/9;object-fit:cover;background:linear-gradient(135deg,#dcefe0,#f7ecc8)}
-.card .body{padding:12px 14px;display:flex;flex-direction:column;gap:6px;flex:1}
-.meta{font-size:11px;display:flex;gap:10px;flex-wrap:wrap;align-items:center}
-.meta .cat{font-weight:800;text-transform:uppercase;letter-spacing:.6px;color:var(--green-bright)}
-.meta .date{color:var(--muted)}
-.card h3{font-size:15.5px;line-height:1.35}
-.card p{color:var(--muted);font-size:13px;flex:1}
-.read{font-weight:800;color:var(--green)}
-body.dark .read{color:#8fd694}
-.side-card{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:14px;margin-bottom:14px;box-shadow:0 2px 10px rgba(0,0,0,.05)}
-.side-card h3{font-size:15px;padding-bottom:6px;margin-bottom:10px;border-bottom:3px solid var(--gold);display:inline-block}
-.chips{display:flex;gap:8px;flex-wrap:wrap}
-.chip{background:var(--chip);color:var(--green);border:0;cursor:pointer;font-weight:700;font-size:12px;padding:5px 10px;border-radius:999px}
-body.dark .chip{color:#bfe6c4}
-.chip.active{background:var(--green);color:#fff}
-.side-links a{display:block;padding:8px 0;font-weight:700;border-bottom:1px solid var(--line)}
-.side-links a:last-child{border-bottom:0}
-.center{text-align:center;margin-top:26px}
-.cat-block{margin-bottom:26px}
-.cat-block h3{font-size:17px;margin-bottom:12px}
-.view-all{display:inline-block;margin-top:16px;font-weight:800}
-.status{text-align:center;padding:40px 16px;color:var(--muted)}
-.video-frame{aspect-ratio:16/9;width:100%;max-width:560px;display:block;margin:0 auto;border:0;border-radius:12px;background:#000}
-.video-facade{position:relative;aspect-ratio:16/9;width:100%;max-width:560px;margin:0 auto;border-radius:16px;overflow:hidden;cursor:pointer;background:linear-gradient(135deg,#073d23,#0b4f2e 45%,#14532d 70%,#7f1d1d);box-shadow:0 14px 34px rgba(7,61,35,.30);border:2px solid #e8a317}
-.video-facade .vf-wave{position:absolute;inset:auto -10% -38% -10%;height:70%;background:radial-gradient(ellipse at 30% 0,rgba(232,163,23,.55),transparent 55%),radial-gradient(ellipse at 75% 10%,rgba(76,154,63,.65),transparent 60%)}
-.video-facade .vf-badge{position:absolute;top:12px;left:12px;background:#e8a317;color:#073d23;font-size:11px;font-weight:800;letter-spacing:.06em;padding:5px 10px;border-radius:999px}
-.video-facade .vf-live{position:absolute;top:12px;right:12px;background:#dc2626;color:#fff;font-size:11px;font-weight:800;letter-spacing:.06em;padding:5px 10px;border-radius:999px}
-.video-facade .vf-play{position:absolute;top:50%;left:50%;transform:translate(-50%,-58%);width:74px;height:74px;border-radius:50%;background:#dc2626;border:3px solid #fff;display:flex;align-items:center;justify-content:center;box-shadow:0 10px 26px rgba(0,0,0,.4);transition:transform .18s ease}
-.video-facade:hover .vf-play,.video-facade:focus-visible .vf-play{transform:translate(-50%,-58%) scale(1.09)}
-.video-facade .vf-play::after{content:"";border-left:24px solid #fff;border-top:15px solid transparent;border-bottom:15px solid transparent;margin-left:7px}
-.video-facade .vf-title{position:absolute;left:0;right:0;bottom:0;padding:34px 18px 14px;color:#fff;text-align:center;background:linear-gradient(transparent,rgba(0,0,0,.55))}
-.video-facade .vf-title b{display:block;font-size:clamp(16px,3.4vw,21px);line-height:1.25}
-.video-facade .vf-title small{opacity:.92;font-size:12.5px}
-@media(max-width:640px){.video-facade{border-radius:13px}.video-facade .vf-play{width:60px;height:60px}.video-facade .vf-play::after{border-left-width:19px;border-top-width:12px;border-bottom-width:12px}}
-.video-btns{display:flex;gap:10px;flex-wrap:wrap;margin-top:14px;justify-content:center}
-.cta{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:22px;text-align:center;margin-bottom:36px}
-.cta h2{margin-bottom:10px}
-.cta p{color:var(--muted);max-width:640px;margin:0 auto 20px}
-.note{font-size:13px;color:var(--muted);margin-top:16px}
-footer{background:var(--green-dark);color:#dcefe0;padding:28px 0 16px;font-size:13.5px}
-.foot-grid{display:grid;grid-template-columns:1.6fr 1fr 1fr;gap:30px}
-footer h4{color:#fff;margin-bottom:12px;font-size:16px}
-footer a{color:#dcefe0;display:block;padding:4px 0}
-footer a:hover{color:var(--gold)}
-.foot-bottom{border-top:1px solid rgba(255,255,255,.18);margin-top:30px;padding-top:18px;display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap;font-size:13.5px}
-.reader{display:none;max-width:760px;margin:auto;padding:26px 16px 48px}
-.reader.open{display:block}
-.back{font-weight:800;cursor:pointer;display:inline-block;margin-bottom:18px}
-.reader h1{font-size:clamp(22px,3.6vw,32px);font-weight:800;line-height:1.2;margin:10px 0}
-.reader .content{font-size:15.5px;margin-top:16px}
-.reader .content p{margin-bottom:16px}
-.reader .content img{max-width:100%;height:auto;border-radius:14px;margin:12px 0}
-.reader .content h2,.reader .content h3{margin:26px 0 10px}
-.reader .content ul,.reader .content ol{margin:0 0 16px 24px}
-.source{margin-top:32px;background:var(--card);border:1px solid var(--line);border-radius:14px;padding:18px 20px;color:var(--muted);font-size:14.5px}
-@media(max-width:900px){.hero-grid{grid-template-columns:1fr}.layout{flex-direction:column}.layout>div:first-child,.layout>aside{width:100%}.grid3{grid-template-columns:1fr 1fr}.foot-grid{grid-template-columns:1fr 1fr}}
-@media(max-width:640px){.grid2,.grid3{grid-template-columns:1fr}nav.menu{margin-left:0;gap:10px}.hero{padding:24px 0}.topbar .wrap{justify-content:center;text-align:center}.sec-head{align-items:flex-start;flex-direction:column}.search{max-width:100%}.foot-grid{grid-template-columns:1fr}h2{font-size:20px}.card img{aspect-ratio:16/8}}
-@media(max-width:400px){.logo small{display:none}nav.menu a{font-size:12.5px}.btn{padding:6px 12px}}
-.side-sticky{position:sticky;top:84px;display:flex;flex-direction:column;gap:14px;max-height:calc(100vh - 100px);overflow-y:auto;scrollbar-width:thin;padding-right:2px}
-.pop-list{list-style:none;margin:0;padding:0;counter-reset:pop}
-.pop-list li{counter-increment:pop;display:flex;gap:10px;padding:9px 0;border-bottom:1px solid var(--line);align-items:flex-start}
-.pop-list li:last-child{border-bottom:0}
-.pop-list li::before{content:counter(pop);flex:0 0 26px;height:26px;border-radius:50%;background:linear-gradient(135deg,var(--green),#12805c);color:#fff;font-weight:800;font-size:13px;display:flex;align-items:center;justify-content:center;margin-top:1px}
-.pop-list a{color:var(--ink);text-decoration:none;font-weight:600;font-size:14.5px;line-height:1.35}
-.pop-list a:hover{color:var(--green)}
-.pop-list small{display:block;color:var(--muted);font-weight:400;font-size:12px;margin-top:2px}
-@media(max-width:900px){.side-sticky{position:static;max-height:none;overflow:visible}}
-.grid3{gap:10px}.grid3 .card{border-radius:10px}.grid3 .card .body{padding:9px 10px;gap:4px}.grid3 .card h3{font-size:13.5px;line-height:1.3}.grid3 .card p{font-size:12px;line-height:1.4;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden}.grid3 .meta{font-size:10px}
-@media(max-width:1100px){.grid3{grid-template-columns:repeat(2,1fr)}}
-@media(max-width:560px){.grid3{grid-template-columns:1fr 1fr;gap:8px}.grid3 .card h3{font-size:12.5px}.grid3 .card p{display:none}}
-</style>
+<link rel="stylesheet" href="assets/beranda.css">
 <script type="application/ld+json">
 {"@context": "https://schema.org", "@graph": [{"@type": "WebSite", "@id": "https://pangkalansusu.github.io/#website", "url": "https://pangkalansusu.github.io/", "name": "PangkalanSusu", "alternateName": "Pangkalan Susu, Langkat", "description": "Global Information Portal • Pangkalan Susu, Langkat, Indonesia", "inLanguage": "id-ID", "publisher": {"@id": "https://pangkalansusu.github.io/#organization"}}, {"@type": "Organization", "@id": "https://pangkalansusu.github.io/#organization", "name": "PangkalanSusu", "url": "https://pangkalansusu.github.io/", "logo": {"@type": "ImageObject", "url": "https://pangkalansusu.github.io/logo.svg"}, "founder": {"@type": "Person", "name": "Bang Sulaiman"}, "areaServed": {"@type": "AdministrativeArea", "name": "Kecamatan Pangkalan Susu, Kabupaten Langkat, Sumatera Utara"}, "sameAs": ["https://pkl-susu.blogspot.com/"]}]}
 </script>
@@ -254,12 +138,7 @@ footer a:hover{color:var(--gold)}
       <span class="vf-play"></span>
       <div class="vf-title"><b>Lagu &amp; Kreasi Pangkalan Susu</b><small>DJ Remix Melayu Langkat • Slow Rock Rindu Kampung • Vlog Kampung Halaman — klik untuk menonton</small></div>
     </div>
-    <script>
-    (function(){var f=document.getElementById('video-facade');if(!f)return;
-    function play(){var i=document.createElement('iframe');i.className='video-frame';i.src='https://www.youtube-nocookie.com/embed/videoseries?list=UUxriZr40y5eoY8G6YzlTROA&autoplay=1';i.title='Video Terbaru dari Channel YouTube PKLSUSU';i.allow='accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture';i.allowFullscreen=true;f.replaceWith(i);}
-    f.addEventListener('click',play);
-    f.addEventListener('keydown',function(e){if(e.key==='Enter'||e.key===' '){e.preventDefault();play();}});})();
-    </script>
+    
     <div class="video-btns">
       <a class="btn red" href="https://www.youtube.com/@pklsusu?sub_confirmation=1" target="_blank" rel="noopener">▶ Subscribe Channel PKLSUSU</a>
       <a class="btn outline" href="https://www.youtube.com/@pklsusu/videos" target="_blank" rel="noopener">Tonton Semua Video PKLSUSU</a>
@@ -316,60 +195,7 @@ footer a:hover{color:var(--gold)}
   </div>
 </div></footer>
 
-<script>
-let posts = [{"title":"144 Unit Industri Pangkalan Susu: Industri Rumah Tangga Mendominasi Data BPS 2025","url":"artikel/144-unit-industri-rumah-tangga-pangkalan-susu.html","cats":["Pasar, UMKM & Kuliner"],"icon":"🛒","excerpt":"144 Unit Industri Pangkalan Susu: Industri Rumah Tangga Mendominasi Data BPS 2025. Fokus a","img":"35745583"},{"title":"2 Madrasah Aliyah di Pangkalan Susu: Pilihan Sekolah Menengah Berbasis Agama untuk Lulusan SMP dan MTs","url":"artikel/2-madrasah-aliyah-pilihan-pangkalan-susu.html","cats":["Pendidikan & Kesehatan"],"icon":"🎓","excerpt":"2 Madrasah Aliyah di Pangkalan Susu: Pilihan Sekolah Menengah Berbasis Agama untuk Lulusan","img":"5692266"},{"title":"29 Unit PAUD di Pangkalan Susu: Cara Orang Tua Membaca Data dan Memilih Layanan Anak Usia Dini","url":"artikel/29-unit-paud-orang-tua-membaca-pangkalan-susu.html","cats":["Pendidikan & Kesehatan"],"icon":"🎓","excerpt":"29 Unit PAUD di Pangkalan Susu: Cara Orang Tua Membaca Data dan Memilih Layanan Anak Usia ","img":"6951484"},{"title":"3 Madrasah Ibtidaiyah di Pangkalan Susu: Pilihan Pendidikan Dasar Berbasis Agama bagi Keluarga","url":"artikel/3-madrasah-ibtidaiyah-pilihan-pangkalan-susu.html","cats":["Pendidikan & Kesehatan"],"icon":"🎓","excerpt":"3 Madrasah Ibtidaiyah di Pangkalan Susu: Pilihan Pendidikan Dasar Berbasis Agama bagi Kelu","img":"10646537"},{"title":"3 SMA di Pangkalan Susu: Pertimbangan Jurusan, Jarak, dan Rencana Kuliah Remaja Langkat","url":"artikel/3-sma-pertimbangan-jurusan-pangkalan-susu.html","cats":["Pendidikan & Kesehatan"],"icon":"🎓","excerpt":"3 SMA di Pangkalan Susu: Pertimbangan Jurusan, Jarak, dan Rencana Kuliah Remaja Langkat. A","img":"7089047"},{"title":"30 Sekolah Dasar di Pangkalan Susu: 28 Negeri dan 2 Swasta, Cara Membaca Sebarannya","url":"artikel/30-sekolah-dasar-28-negeri-2-pangkalan-susu.html","cats":["Pendidikan & Kesehatan"],"icon":"🎓","excerpt":"30 Sekolah Dasar di Pangkalan Susu: 28 Negeri dan 2 Swasta, Cara Membaca Sebarannya. Artik","img":"20806399"},{"title":"41 Kasus Kejahatan Tercatat pada 2024 di Pangkalan Susu: Membaca Data BPS dan Polsek dengan Bijak","url":"artikel/41-kasus-kejahatan-tercatat-pangkalan-susu.html","cats":["Profil & Geografi"],"icon":"🗺️","excerpt":"41 Kasus Kejahatan Tercatat pada 2024 di Pangkalan Susu: Membaca Data BPS dan Polsek denga","img":"259006"},{"title":"5 MTs di Pangkalan Susu: Jalur Madrasah Tsanawiyah setelah SD atau MI","url":"artikel/5-mts-jalur-madrasah-pangkalan-susu.html","cats":["Pendidikan & Kesehatan"],"icon":"🎓","excerpt":"5 MTs di Pangkalan Susu: Jalur Madrasah Tsanawiyah setelah SD atau MI. Artikel ini membaha","img":"4249159"},{"title":"5 SMK di Pangkalan Susu: Cara Memilih Jurusan Kejuruan sesuai Minat dan Peluang Kerja","url":"artikel/5-smk-memilih-jurusan-kejuruan-pangkalan-susu.html","cats":["Pendidikan & Kesehatan"],"icon":"🎓","excerpt":"5 SMK di Pangkalan Susu: Cara Memilih Jurusan Kejuruan sesuai Minat dan Peluang Kerja. Art","img":"8669061"},{"title":"52 Dusun dan 21 Lingkungan Pangkalan Susu: Membaca Peta Satuan Wilayah Terkecil","url":"artikel/52-dusun-21-lingkungan-membaca-pangkalan-susu.html","cats":["Profil & Geografi"],"icon":"🗺️","excerpt":"52 Dusun dan 21 Lingkungan Pangkalan Susu: Membaca Peta Satuan Wilayah Terkecil. Sebaran 5","img":"7491723"},{"title":"9 SMP di Pangkalan Susu: Memetakan Pilihan Lulusan SD dan MI di Kecamatan Pesisir Langkat","url":"artikel/9-smp-memetakan-pilihan-pangkalan-susu.html","cats":["Pendidikan & Kesehatan"],"icon":"🎓","excerpt":"9 SMP di Pangkalan Susu: Memetakan Pilihan Lulusan SD dan MI di Kecamatan Pesisir Langkat.","img":"11193190"},{"title":"Abon Ikan dalam Kehidupan Sehari-hari Warga Kampung","url":"artikel/abon-ikan-kehidupan-sehari-hari-warga-kampung.html","cats":["Nelayan & Hasil Laut"],"icon":"🎣","excerpt":"Abon Ikan dalam Kehidupan Sehari-hari Warga Kampung. Abon ikan dibuat dari daging ikan yan","img":"33058635"},{"title":"Abon Ikan dan Ekonomi Keluarga: Menghitung dengan Jujur","url":"artikel/abon-ikan-ekonomi-keluarga-menghitung-jujur.html","cats":["Nelayan & Hasil Laut"],"icon":"🎣","excerpt":"Abon Ikan dan Ekonomi Keluarga: Menghitung dengan Jujur. Abon ikan dibuat dari daging ikan","img":"3425993"},{"title":"Abon Ikan dan Serundeng Pangkalan Susu: Olahan Awet untuk Oleh-oleh Langkat","url":"artikel/abon-ikan-serundeng-olahan-pangkalan-susu.html","cats":["Pasar, UMKM & Kuliner"],"icon":"🛒","excerpt":"Abon Ikan dan Serundeng Pangkalan Susu: Olahan Awet untuk Oleh-oleh Langkat. Fokus artikel","img":"20142534"},{"title":"Abon Ikan di Pangkalan Susu: Mengenal Dasar-Dasarnya","url":"artikel/abon-ikan-dasar-pangkalan-susu.html","cats":["Nelayan & Hasil Laut"],"icon":"🎣","excerpt":"Abon Ikan di Pangkalan Susu: Mengenal Dasar-Dasarnya. Abon ikan dibuat dari daging ikan ya","img":"5638626"},{"title":"Abon Ikan Saat Musim Hujan, Kemarau, dan Paceklik","url":"artikel/abon-ikan-musim-hujan-kemarau-paceklik.html","cats":["Nelayan & Hasil Laut"],"icon":"🎣","excerpt":"Abon Ikan Saat Musim Hujan, Kemarau, dan Paceklik. Musim sangat menentukan kehidupan pesis","img":"36123467"},{"title":"Abrasi dan Akresi di Pantai Langkat: Garis Pantai yang Bergerak","url":"artikel/abrasi-akresi-pantai-langkat-garis-bergerak.html","cats":["Pesisir, Sungai & Pulau"],"icon":"🌊","excerpt":"Abrasi dan Akresi di Pantai Langkat: Garis Pantai yang Bergerak. Garis pantai Langkat tida","img":"6493457"},{"title":"Abrasi Pantai dalam Kehidupan Sehari-hari Warga Kampung","url":"artikel/abrasi-pantai-kehidupan-sehari-hari-warga.html","cats":["Lingkungan, Keselamatan & Teknologi Warga"],"icon":"🌿","excerpt":"Abrasi Pantai dalam Kehidupan Sehari-hari Warga Kampung. Abrasi adalah terkikisnya daratan","img":"11939207"},{"title":"Abrasi Pantai dan Ekonomi Keluarga: Menghitung dengan Jujur","url":"artikel/abrasi-pantai-ekonomi-keluarga-menghitung.html","cats":["Pesisir, Sungai & Pulau"],"icon":"🌊","excerpt":"Abrasi Pantai dan Ekonomi Keluarga: Menghitung dengan Jujur. Abrasi adalah terkikisnya dar","img":"35772132"},{"title":"Abrasi Pantai di Pangkalan Susu: Mengenal Dasar-Dasarnya","url":"artikel/abrasi-pantai-dasar-pangkalan-susu.html","cats":["Lingkungan, Keselamatan & Teknologi Warga"],"icon":"🌿","excerpt":"Abrasi Pantai di Pangkalan Susu: Mengenal Dasar-Dasarnya. Abrasi adalah terkikisnya darata","img":"586998"},{"title":"Abrasi Pantai Saat Musim Hujan, Kemarau, dan Paceklik","url":"artikel/abrasi-pantai-musim-hujan-kemarau-paceklik.html","cats":["Lingkungan, Keselamatan & Teknologi Warga"],"icon":"🌿","excerpt":"Abrasi Pantai Saat Musim Hujan, Kemarau, dan Paceklik. Musim sangat menentukan kehidupan p","img":"31439952"},{"title":"Abrasi Pantai untuk Anak, Remaja, dan Pendidikan Keluarga","url":"artikel/abrasi-pantai-anak-remaja-pendidikan-keluarga.html","cats":["Pesisir, Sungai & Pulau"],"icon":"🌊","excerpt":"Abrasi Pantai untuk Anak, Remaja, dan Pendidikan Keluarga. Abrasi adalah terkikisnya darat","img":"8438012"},{"title":"Abrasi Pantai: Penyebab, Dampak, dan Cara Menguranginya","url":"artikel/abrasi-pantai-penyebab-dampak-menguranginya.html","cats":["Pesisir, Sungai & Pulau"],"icon":"🌊","excerpt":"Abrasi Pantai: Penyebab, Dampak, dan Cara Menguranginya. Uraian rinci tentang erosi pantai","img":"13519711"},{"title":"Adab di Masjid bagi Jamaah Pangkalan Susu: Saf, Telepon, dan Anak-Anak","url":"artikel/adab-masjid-jamaah-saf-telepon-pangkalan-susu.html","cats":["Keberagaman Suku & Agama"],"icon":"🤝","excerpt":"Adab di Masjid bagi Jamaah Pangkalan Susu: Saf, Telepon, dan Anak-Anak. Membahas adab jama","img":"30956654"}];
-fetch("posts.json").then(r=>r.json()).then(d=>{posts=d;renderChips();renderGrid();renderCatBlocks();}).catch(()=>{});
-let activeCat="Semua", query="", shown=12;
-function esc(s){ const d=document.createElement("div"); d.textContent=s||""; return d.innerHTML; }
-function catCounts(){ const m={}; posts.forEach(p=>p.cats.forEach(c=>m[c]=(m[c]||0)+1));
-  return Object.entries(m); }
-function renderChips(){
-  const cats=[["Semua",posts.length],...catCounts()];
-  document.getElementById("chips").innerHTML=cats.map(([c,n])=>
-    `<button class="chip ${c===activeCat?'active':''}" onclick="setCat('${esc(c).replace(/'/g,"\\'")}')">${esc(c)} (${n})</button>`).join("");
-}
-function setCat(c){ activeCat=c; shown=12; renderChips(); renderGrid();
-  document.getElementById("artikel").scrollIntoView({behavior:"smooth"}); }
-function doSearch(e){ e.preventDefault(); query=document.getElementById("q").value.trim().toLowerCase(); activeCat="Semua"; shown=12; renderChips(); renderGrid();
-  document.getElementById("artikel").scrollIntoView({behavior:"smooth"}); return false; }
-let searchTimer;
-function liveSearch(v){ clearTimeout(searchTimer); searchTimer=setTimeout(()=>{ query=v.trim().toLowerCase(); activeCat="Semua"; shown=12; renderChips(); renderGrid(); },250); }
-function showMore(){ shown+=12; renderGrid(); }
-function cardHtml(p){
-  return `<a class="card" href="${esc(p.url)}">
-    ${p.img?`<img src="${esc(/^\d+$/.test(p.img)?("https://images.pexels.com/photos/"+p.img+"/pexels-photo-"+p.img+".jpeg?auto=compress&cs=tinysrgb&w=800&h=450&fit=crop"):p.img)}" alt="${esc(p.title)}" loading="lazy" style="width:100%;aspect-ratio:16/9;object-fit:cover;display:block">`:`<div style="background:linear-gradient(135deg,#dcefe0,#f7ecc8);font-size:40px;text-align:center;padding:20px 0">${p.icon}</div>`}
-    <div class="body">
-      <div class="meta"><span class="cat">${esc(p.cats[0])}</span><span class="date">Artikel Original</span></div>
-      <h3>${esc(p.title)}</h3><p>${esc(p.excerpt)}…</p>
-      <span class="read">Baca →</span>
-    </div></a>`;
-}
-function renderGrid(){
-  const words=query.split(/\s+/).filter(Boolean);
-  const list=posts.filter(p=>(activeCat==="Semua"||p.cats.includes(activeCat))&&
-    words.every(w=>(p.title+" "+p.excerpt+" "+p.cats.join(" ")+" "+p.url).toLowerCase().includes(w)));
-  const grid=document.getElementById("grid"),status=document.getElementById("status"),more=document.getElementById("more");
-  if(!list.length){ grid.innerHTML=""; more.style.display="none"; status.style.display="block";
-    status.textContent="Tidak ada artikel yang cocok. Coba kata kunci atau kategori lain."; return; }
-  status.style.display="block";
-  status.textContent=query?("Ditemukan "+list.length+" artikel untuk \u201c"+query+"\u201d"+(list.length>shown?(" — menampilkan "+shown+" pertama, klik Muat Artikel Lainnya untuk sisanya."):"")):(activeCat==="Semua"?("Menampilkan "+Math.min(shown,list.length)+" dari "+list.length+" artikel."):("Kategori "+activeCat+": "+list.length+" artikel."));
-  grid.innerHTML=list.slice(0,shown).map(cardHtml).join("");
-  more.style.display=list.length>shown?"":"none";
-}
-function renderCatBlocks(){
-  document.getElementById("cat-blocks").innerHTML=catCounts().map(([c,n])=>{
-    const items=posts.filter(p=>p.cats.includes(c)).slice(0,3);
-    return `<div class="cat-block"><h3>${esc(c)} <span style="color:var(--muted);font-size:15px">(${n} artikel)</span></h3>
-      <div class="grid3">${items.map(cardHtml).join("")}</div>
-      <a class="view-all" href="#artikel" onclick="setCat('${esc(c).replace(/'/g,"\\'")}');return false;">Lihat Semua Artikel ${esc(c)} →</a></div>`;
-  }).join("");
-}
-function showHome(e){
-  if(e&&e.currentTarget&&e.currentTarget.getAttribute("href")==="./") e.preventDefault();
-  document.title="Pangkalan Susu, Langkat, Indonesia — Global Information Portal | PangkalanSusu";
-}
-renderChips(); renderGrid(); renderCatBlocks();
-</script>
+
 <div id="cookie-banner" style="display:none;position:fixed;left:14px;right:14px;bottom:14px;z-index:99;background:#073d23;color:#eef4ee;border:1px solid #e8a317;border-radius:14px;padding:16px 18px;box-shadow:0 10px 30px rgba(0,0,0,.3);max-width:720px;margin:auto;font-size:14px;line-height:1.55">
 <strong>🍪 Kami menggunakan cookie</strong><br>
 Situs ini menggunakan cookie untuk preferensi tampilan, statistik, dan iklan Google AdSense agar pengalaman Anda lebih baik. Dengan menekan Setuju, Anda menyetujui <a href="privasi.html" style="color:#f2b705;font-weight:700">Kebijakan Privasi</a> dan <a href="kebijakan-cookie.html" style="color:#f2b705;font-weight:700">Kebijakan Cookie</a> kami.
@@ -377,20 +203,9 @@ Situs ini menggunakan cookie untuk preferensi tampilan, statistik, dan iklan Goo
 <button id="cookie-accept" style="background:#e8a317;color:#231a02;border:0;border-radius:999px;padding:9px 20px;font-weight:800;cursor:pointer">Setuju</button>
 <button id="cookie-decline" style="background:transparent;color:#eef4ee;border:1.5px solid #dcefe0;border-radius:999px;padding:9px 20px;font-weight:700;cursor:pointer">Tolak Cookie Non-Esensial</button>
 </div></div>
-<script>
-(function(){try{
- if(!localStorage.getItem('pangkalansusu-cookie-consent')){
-  var b=document.getElementById('cookie-banner'); b.style.display='block';
-  document.getElementById('cookie-accept').onclick=function(){localStorage.setItem('pangkalansusu-cookie-consent','accepted');b.style.display='none';};
-  document.getElementById('cookie-decline').onclick=function(){localStorage.setItem('pangkalansusu-cookie-consent','declined');b.style.display='none';};
- }}catch(e){}})();
-</script>
+
 <button id="btn-top" aria-label="Kembali ke atas" title="Kembali ke atas" style="display:none;position:fixed;right:16px;bottom:16px;z-index:98;background:#0b4f2e;color:#fff;border:2px solid #e8a317;border-radius:999px;padding:11px 16px;font-weight:800;font-size:13.5px;cursor:pointer;box-shadow:0 8px 22px rgba(0,0,0,.28)">↑ TOP</button>
-<script>
-(function(){var b=document.getElementById('btn-top');if(!b)return;
-function t(){b.style.display=(window.scrollY>400)?'block':'none';}
-window.addEventListener('scroll',t,{passive:true});t();
-b.addEventListener('click',function(){window.scrollTo({top:0,behavior:'smooth'});});})();
-</script>
+
+<script src="assets/beranda.js" defer></script>
 </body>
 </html>
