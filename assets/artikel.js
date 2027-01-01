@@ -1,3 +1,5 @@
+/* Google Analytics 4 PangkalanSusu */
+(function(){var s=document.createElement("script");s.async=true;s.src="https://www.googletagmanager.com/gtag/js?id=G-CMQ8HVRMZN";document.head.appendChild(s);window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}window.gtag=gtag;gtag("js",new Date());gtag("config","G-CMQ8HVRMZN");})();
 (function(){
 var play=document.getElementById('tts-play'),pause=document.getElementById('tts-pause'),stop=document.getElementById('tts-stop'),rate=document.getElementById('tts-rate'),status=document.getElementById('tts-status');
 if(!('speechSynthesis' in window)){status.textContent='Maaf, peramban ini belum mendukung suara teks. Coba gunakan Chrome atau Edge terbaru.';play.disabled=true;return;}

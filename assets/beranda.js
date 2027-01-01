@@ -1,3 +1,5 @@
+/* Google Analytics 4 PangkalanSusu */
+(function(){var s=document.createElement("script");s.async=true;s.src="https://www.googletagmanager.com/gtag/js?id=G-CMQ8HVRMZN";document.head.appendChild(s);window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}window.gtag=gtag;gtag("js",new Date());gtag("config","G-CMQ8HVRMZN");})();
 (function(){var f=document.getElementById('video-facade');if(!f)return;
     function play(){var i=document.createElement('iframe');i.className='video-frame';i.src='https://www.youtube-nocookie.com/embed/videoseries?list=UUxriZr40y5eoY8G6YzlTROA&autoplay=1';i.title='Video Terbaru dari Channel YouTube PKLSUSU';i.allow='accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture';i.allowFullscreen=true;f.replaceWith(i);}
     f.addEventListener('click',play);
